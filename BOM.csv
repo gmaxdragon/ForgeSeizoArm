@@ -1,0 +1,96 @@
+Part,Cost,Quantity to buy,Total cost if needed,Board,Status,Per board,Reuse quantity,References,Manufacturer part or code,Supplier link,Notes
+Main PCB fabrication,9.70,5,48.50,Main H,Buy,1,,,JLCPCB,https://cart.jlcpcb.com/quote,"Dec 26 calculator for 5 bare 198 x 145 mm FR-4 boards, 4 layers, 1.6 mm, lead-free HASL. Includes engineering and finish. Hand assemble one."
+1.8k 1%,0.18000,4,0.72,Main H,Buy,4,,R94 R95 R110 R111,ERJ-8ENF1801V,https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-8ENF1801V/1746557,Footprint R_1206_3216Metric.
+100R,0.03400,10,0.34,Main H,Buy,6,,R25 R27 R29 R34 R36 R38,RC0805FR-07100RL,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100RL/727543,Lower cost at this quantity. Includes 4 spare(s). Footprint R_0805_2012Metric.
+100nF,0.04500,24,1.08,Main H,Buy,24,,C1 C4 C6 C8 C9 C10 C11 C12 C13 C14 C20 C21 C42 C43 C44 C45 C46 C47 C48 C49 C50 C51 C52 C53,CL21B104KBCNNNC,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661,Footprint C_0805_2012Metric.
+100uF 16V,1.09000,1,1.09,Main H,Buy,1,,C19,EEU-FR1J101,https://www.digikey.com/en/products/detail/panasonic-electronic-components/EEU-FR1J101/3072282,63 V candidate for 10 mm body and 5 mm pitch. Check height and ESR. Footprint CP_Radial_D10.0mm_P5.00mm.
+100uF 50V,1.09000,4,4.36,Main H,Buy,4,,C2 C3 C5 C7,EEU-FR1J101,https://www.digikey.com/en/products/detail/panasonic-electronic-components/EEU-FR1J101/3072282,63 V candidate for 10 mm body and 5 mm pitch. Check height and ESR. Footprint CP_Radial_D10.0mm_P5.00mm.
+10k,0.02840,37,1.05,Main H,Buy,37,,R1 R2 R4 R5 R7 R8 R10 R11 R26 R28 R30 R35 R37 R39 R40 R41 R42 R43 R44 R45 R50 R51 R61 R64 R65 R66 R67 R70 R92 R96 R100 R101 R102 R103 R104 R105 R112,RC0805FR-0710KL,https://www.digikey.com/en/products/detail/yageo/RC0805FR-0710KL/727535,Footprint R_0805_2012Metric.
+10k,0.11000,4,0.44,Main H,Buy,4,,R85 R86 R87 R88,RC1206FR-0710KL,https://www.digikey.com/en/products/detail/yageo/RC1206FR-0710KL/731430,Footprint R_1206_3216Metric.
+10 milliohm shunt 1% 1 W,0.59000,5,2.95,Main H,Buy,5,,R81 R82 R83 R84 R93,RL2512FK-070R01L,https://www.digikey.com/en/products/detail/yageo/RL2512FK-070R01L/1037140,Footprint R_2512_6332Metric.
+1A*,2.47000,1,2.47,Main H,Buy,1,,F5,0451001.MRL,https://www.digikey.com/en/products/detail/littelfuse-inc./0451001.MRL/813055,Provisional fuse rating. Verify fault current and protection. Footprint Fuse_Littelfuse-NANO2-451_453.
+1N4148W,0.18000,2,0.36,Main H,Buy,2,,D10 D12,1N4148W-7-F,https://www.digikey.com/en/products/detail/diodes-incorporated/1N4148W-7-F/814371,Footprint D_SOD-123.
+1k,0.03800,11,0.42,Main H,Buy,11,,R14 R16 R18 R20 R22 R24 R60 R62 R63 R68 R69,RC0805FR-071KL,https://www.digikey.com/en/products/detail/yageo/RC0805FR-071KL/727444,Footprint R_0805_2012Metric.
+1k 0.1%,0.10000,2,0.20,Main H,Buy,2,,R114 R116,RT0805BRD071KL,https://www.digikey.com/en/products/detail/yageo/RT0805BRD071KL/5139268,Footprint R_0805_2012Metric.
+1uF 10V,0.11000,1,0.11,Main H,Buy,1,,C41,CL21B105KPFNNNG,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KPFNNNG/22313016,Footprint C_0805_2012Metric.
+2-pole terminal,1.16000,5,5.80,Main H,Buy,5,,J1 J19 J20 J21 J26,1715721,https://www.digikey.com/en/products/detail/phoenix-contact/1715721/260631,"Footprint TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal."
+2A*,2.47000,4,9.88,Main H,Buy,4,,F1 F2 F3 F4,0451002.MRL,https://www.digikey.com/en/products/detail/littelfuse-inc/0451002-MRL/700822,Provisional fuse rating. Verify fault current and protection. Footprint Fuse_Littelfuse-NANO2-451_453.
+Motor header 1x4 male 2.54 mm,0.44000,4,1.76,Main H,Buy,4,,J2 J3 J4 J5,68000-104HLF,https://www.digikey.com/en/products/detail/amphenol-cs-fci/68000-104HLF/1878462,Board connector only. Confirm mating cable and pin order. Footprint PinHeader_1x04_P2.54mm_Vertical.
+4.7k,0.03800,19,0.72,Main H,Buy,19,,R3 R6 R9 R12 R13 R15 R17 R19 R21 R23 R31 R32 R46 R47 R48 R49 R90 R91 R97,RC0805FR-074K7L,https://www.digikey.com/en/products/detail/yageo/RC0805FR-074K7L/727929,Footprint R_0805_2012Metric.
+8.06k 0.1%,0.12000,2,0.24,Main H,Buy,2,,R113 R115,RT0805BRD078K06L,https://www.digikey.com/en/products/detail/yageo/RT0805BRD078K06L/1076074,Footprint R_0805_2012Metric.
+AO3400A,0.32200,10,3.22,Main H,Buy,8,,Q1 Q2 Q3 Q4 Q5 Q6 Q7 Q8,AO3400A,https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3400A/1855772,Lower cost at this quantity. Includes 2 spare(s). Footprint SOT-23.
+AO3401A,0.52000,1,0.52,Main H,Buy,1,,Q9,AO3401A,https://www.digikey.com/en/products/detail/alpha-omega-semiconductor-inc/AO3401A/1855943,Footprint SOT-23.
+External drive header,0.23000,2,0.46,Main H,Buy,2,,J12 J13,B6B-XH-A,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B6B-XH-A/1000381,Board connector only. Confirm mating cable and pin order. Footprint JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical.
+Home switch header,0.10000,6,0.60,Main H,Buy,6,,J6 J7 J8 J9 J10 J11,B2B-XH-A,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045,Board connector only. Confirm mating cable and pin order. Footprint JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical.
+LTV-817,0.39000,2,0.78,Main H,Buy,2,,U11 U12,LTV-817,https://www.digikey.com/en/products/detail/liteon/LTV-817/385836,Footprint DIP-4_W7.62mm.
+MCP23017,1.62000,1,1.62,Main H,Buy,1,,U5,MCP23017-E/SO,https://www.digikey.com/en/products/detail/microchip-technology/MCP23017-E-SO/894271,Footprint SOIC-28W_7.5x17.9mm_P1.27mm.
+PANEL,0.17000,1,0.17,Main H,Buy,1,,J54,B4B-XH-A,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B4B-XH-A/1651047,Board connector only. Confirm mating cable and pin order. Footprint JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical.
+Raspberry Pi Pico,4.59000,1,4.59,Main H,Buy,1,,A1,SC0915,https://www.digikey.com/en/products/detail/raspberry-pi/SC0915/13624793,Footprint RaspberryPi_Pico_Common_THT.
+SHLDR,0.16000,1,0.16,Main H,Buy,1,,J38,B2P-VH,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547,Board connector only. Confirm mating cable and pin order. Footprint JST_VH_B2P-VH_1x02_P3.96mm_Vertical.
+SMBJ15A,0.43000,4,1.72,Main H,Buy,4,,D5 D6 D7 D8,SMBJ15A,https://www.digikey.com/en/products/detail/smc-diode-solutions-llc/SMBJ15A/29198785,Footprint D_SMB.
+SMBJ5.0A,0.77000,1,0.77,Main H,Buy,1,,D9,SMBJ5.0A,https://www.digikey.com/en/products/detail/semtech-corporation/SMBJ5-0A/26252743,Footprint D_SMB.
+SN74HC688PW,0.96000,1,0.96,Main H,Buy,1,,U31,SN74HC688PWR,https://www.digikey.com/en/products/detail/texas-instruments/SN74HC688PWR/377029,Footprint TSSOP-20_4.4x6.5mm_P0.65mm.
+SN74LVC1G02DBV,0.90000,1,0.90,Main H,Buy,1,,U34,SN74LVC1G02DBVT,https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G02DBVT/3506125,DBVT packaging for DBV footprint. Footprint SOT-23-5.
+SN74LVC1G07DBV,0.14000,1,0.14,Main H,Buy,1,,U26,SN74LVC1G07DBVR,https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G07DBVR/377454,Footprint SOT-23-5.
+SN74LVC1G14DBV,0.14000,1,0.14,Main H,Buy,1,,U32,SN74LVC1G14DBVR,https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G14DBVR/385724,Footprint SOT-23-5.
+SN74LVC1G17DBV,0.96000,2,1.92,Main H,Buy,2,,U27 U28,SN74LVC1G17DBVT,https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G17DBVT/1592019,DBVT packaging for DBV footprint. Footprint SOT-23-5.
+SN74LVC1G74DCT,0.89980,1,0.90,Main H,Buy,1,,U29,SN74LVC1G74DCTR,https://www.lcsc.com/product-image/C840104.html,LCSC C840104. Verify availability before ordering. Footprint SSOP-8_2.95x2.8mm_P0.65mm_TI_DCT0008A.
+SN74LVC244APW,0.52000,2,1.04,Main H,Buy,2,,U30 U33,SN74LVC244APWR,https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC244APWR/276498,Footprint TSSOP-20_4.4x6.5mm_P0.65mm.
+SS56,0.10490,5,0.52,Main H,Buy,4,,D1 D2 D3 D4,SS56 / C237245,https://www.lcsc.com/product-detail/C237245.html,LCSC minimum five. Four fitted and one spare. Footprint D_SMC.
+STATUS,0.16000,1,0.16,Main H,Buy,1,,J14,B3B-PH-K-S,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-PH-K-S/926612,Board connector only. Confirm mating cable and pin order. Footprint JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical.
+TL431BIDBZ,0.38000,2,0.76,Main H,Buy,2,,U13 U14,TL431BIDBZR,https://www.digikey.com/en/products/detail/texas-instruments/TL431BIDBZR/863704,Footprint SOT-23.
+TPS3808G33DBV,1.84000,1,1.84,Main H,Buy,1,,U25,TPS3808G33DBVR,https://www.digikey.com/en/products/detail/texas-instruments/TPS3808G33DBVR/666727,Footprint SOT-23-6.
+TPS3808G50DBV,2.50000,1,2.50,Main H,Buy,1,,U35,TPS3808G50DBVT,https://www.digikey.com/en/products/detail/texas-instruments/TPS3808G50DBVT/1671563,DBVT packaging for DBV footprint. Footprint SOT-23-6.
+MIDDLE,0.16000,1,0.16,Main H,Buy,1,,J36,B2P-VH,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547,Board connector only. Confirm mating cable and pin order. Footprint JST_VH_B2P-VH_1x02_P3.96mm_Vertical.
+Pin strip 1x20,1.60000,2,3.20,Main H,Buy,2,,,68000-120HLF,https://www.digikey.com/en/products/detail/amphenol-icc-fci/68000-120HLF/1878593,
+Socket strip 1x08,0.60000,8,4.80,Main H,Buy,8,,,PPPC081LFBN-RC,https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC081LFBN-RC/810180,
+Socket strip 1x20,1.23000,2,2.46,Main H,Buy,2,,,PPPC201LFBN-RC,https://www.digikey.com/en/products/detail/sullins-connector-solutions/PPPC201LFBN-RC/810192,
+A4988,0.00000,0,0.00,Main H,Owned,4,4,A2 A3 A4 A5,A4988,https://www.pololu.com/product/1182,Already owned. Link shows carrier type. Check module orientation.
+0.5A*,2.47000,0,0.00,Main H,Optional,1,,F6,0451.500MRL,https://www.digikey.com/en/products/detail/littelfuse-inc/0451-500MRL/700814,Provisional fuse rating. Verify fault current and protection. Optional positions left empty. Unit price shown for reference. Footprint Fuse_Littelfuse-NANO2-451_453.
+100nF,0.10000,0,0.00,Main H,Optional,5,,C22 C23 C24 C25 C26,CL21B104KBCNNNC,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661,Optional positions left empty. Unit price shown for reference. Footprint C_0805_2012Metric.
+2-pole terminal,1.16000,0,0.00,Main H,Optional,1,,J23,1715721,https://www.digikey.com/en/products/detail/phoenix-contact/1715721/260631,"Optional positions left empty. Unit price shown for reference. Footprint TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal."
+Cable tag,0.12000,0,0.00,Main H,Optional,6,,J28 J29 J30 J31 J32 J33,B2B-PH-K-S,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-PH-K-S/926611,Board connector only. Confirm mating cable and pin order. Optional positions left empty. Unit price shown for reference. Footprint JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical.
+FAN OUT,0.12000,0,0.00,Main H,Optional,1,,J22,B2B-ZR,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-ZR/926564,Board connector only. Confirm mating cable and pin order. Optional positions left empty. Unit price shown for reference. Footprint JST_ZH_B2B-ZR_1x02_P1.50mm_Vertical.
+I2C DISPLAY,0.20000,0,0.00,Main H,Optional,1,,J27,B4B-PH-K-S,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B4B-PH-K-S/926613,Board connector only. Confirm mating cable and pin order. Optional positions left empty. Unit price shown for reference. Footprint JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical.
+I2C IMU,0.20000,0,0.00,Main H,Optional,1,,J37,B4B-PH-K-S,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B4B-PH-K-S/926613,Board connector only. Confirm mating cable and pin order. Optional positions left empty. Unit price shown for reference. Footprint JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical.
+INA226,3.19000,0,0.00,Main H,Optional,5,,U1 U2 U3 U4 U9,INA226AIDGSR,https://www.digikey.com/en/products/detail/texas-instruments/INA226AIDGSR/2687236,Optional positions left empty. Unit price shown for reference. Footprint TSSOP-10_3x3mm_P0.5mm.
+SINK PADS,0.00000,0,0.00,Main H,Optional,4,,J55 J56 J57 J58,PCB copper,https://github.com/gmaxdragon/ForgeSeizoArm/tree/main/PCB/MainArm-H,Four integrated pad pairs. No separate component. External energy absorbers excluded. Footprint SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm.
+SS56,0.10490,0,0.00,Main H,Optional,1,,D11,SS56 / C237245,https://www.lcsc.com/product-detail/C237245.html,Spare included with D1 to D4. Leave D11 empty. Optional positions left empty. Unit price shown for reference. Footprint D_SMC.
+Top PCB fabrication,1.04,5,5.20,Top D.1,Quoted,,,,JLCPCB Y32,https://cart.jlcpcb.com/quote,"Dec 13 quote. Five boards, two assembled, three bare. Lead-free finish."
+Setup and stencil,9.79,1,9.79,Top D.1,Quoted,,,,JLCPCB Y32,https://jlcpcb.com/pcb-assembly,Batch fee for two complete assemblies.
+Extended part loading,24.72,1,24.72,Top D.1,Quoted,,,,JLCPCB Y32,https://jlcpcb.com/pcb-assembly,Batch fee for two complete assemblies.
+Surface mount assembly,0.77,1,0.77,Top D.1,Quoted,,,,JLCPCB Y32,https://jlcpcb.com/pcb-assembly,Batch fee for two complete assemblies.
+Placement review,0.45,1,0.45,Top D.1,Quoted,,,,JLCPCB Y32,https://jlcpcb.com/pcb-assembly,Batch fee for two complete assemblies.
+Hand soldering,4.14,1,4.14,Top D.1,Quoted,,,,JLCPCB Y32,https://jlcpcb.com/pcb-assembly,Batch fee for two complete assemblies.
+Special parts and nitrogen,0.98,1,0.98,Top D.1,Quoted,,,,JLCPCB Y32,https://jlcpcb.com/pcb-assembly,Batch fee for two complete assemblies.
+U262-161N-4BVC11,0.40720,4,1.6288,Top D.1,Quoted,2,,"J1,J2",C319148,https://jlcpcb.com/partdetail/XKBConnectivity-U262_161N4BVC11/C319148,"JLCPCB Y32, Dec 13. Two builds."
+ESP32-C3-WROOM-02-N4,3.03580,2,6.0716,Top D.1,Quoted,1,,U1,C2934560,https://jlcpcb.com/partdetail/3281215-ESP32_C3_WROOM_02N4/C2934560,"JLCPCB Y32, Dec 13. Two builds."
+AP2112K-3.3,0.16640,5,0.8320,Top D.1,Quoted,1,,U2,C51118,https://jlcpcb.com/partdetail/C51118,"JLCPCB Y32, Dec 13. Includes ordering allowance."
+TPS2553DBVR,0.53920,5,2.6960,Top D.1,Quoted,2,,"U3,U4",C55266,https://jlcpcb.com/partdetail/TexasInstruments-TPS2553DBVR/C55266,"JLCPCB Y32, Dec 13. Includes ordering allowance."
+USBLC6-2SC6,0.16160,5,0.8080,Top D.1,Quoted,1,,D1,C7519,https://jlcpcb.com/partdetail/USBLC6-2SC6/C7519,"JLCPCB Y32, Dec 13. Includes ordering allowance."
+5k1 resistor 0603,0.00150,8,0.0120,Top D.1,Quoted,4,,"R1,R2,R3,R4",C23186,https://jlcpcb.com/partdetail/23913-0603WAF5101T5E/C23186,"JLCPCB Y32, Dec 13. Two builds."
+22 resistor 0603,0.00140,4,0.0056,Top D.1,Quoted,2,,"R5,R6",C23345,https://jlcpcb.com/partdetail/C23345,"JLCPCB Y32, Dec 13. Two builds."
+10k resistor 0603,0.00170,20,0.0340,Top D.1,Quoted,10,,"R7,R8,R9,R10,R11,R12,R20,R21,R26,R27",C25804,https://jlcpcb.com/partdetail/C25804,"JLCPCB Y32, Dec 13. Two builds."
+4k7 resistor 0603,0.00160,8,0.0128,Top D.1,Quoted,4,,"R13,R14,R15,R16",C23162,https://jlcpcb.com/partdetail/C23162,"JLCPCB Y32, Dec 13. Two builds."
+220k resistor 0603,0.00150,4,0.0060,Top D.1,Quoted,2,,"R17,R18",C22961,https://jlcpcb.com/partdetail/0603WAF2203T5E/C22961,"JLCPCB Y32, Dec 13. Two builds."
+1k resistor 0603,0.00150,2,0.0030,Top D.1,Quoted,1,,R19,C21190,https://jlcpcb.com/partdetail/C21190,"JLCPCB Y32, Dec 13. Two builds."
+20k resistor 0603,0.00170,4,0.0068,Top D.1,Quoted,2,,"R22,R23",C4184,https://jlcpcb.com/partdetail/0603WAF2002T5E/C4184,"JLCPCB Y32, Dec 13. Two builds."
+100 resistor 0603,0.00160,4,0.0064,Top D.1,Quoted,2,,"R24,R25",C22775,https://jlcpcb.com/partdetail/C22775,"JLCPCB Y32, Dec 13. Two builds."
+1uF capacitor 0603,0.00870,8,0.0696,Top D.1,Quoted,4,,"C1,C4,C10,C11",C15849,https://jlcpcb.com/partdetail/C15849,"JLCPCB Y32, Dec 13. Two builds."
+10uF capacitor 0805,0.02210,4,0.0884,Top D.1,Quoted,2,,"C2,C5",C15850,https://jlcpcb.com/partdetail/C15850,"JLCPCB Y32, Dec 13. Two builds."
+100nF capacitor 0603,0.00510,16,0.0816,Top D.1,Quoted,8,,"C3,C6,C7,C8,C9,C12,C13,C14",C14663,https://jlcpcb.com/partdetail/C14663,"JLCPCB Y32, Dec 13. Two builds."
+TS-1088,0.05040,6,0.3024,Top D.1,Quoted,3,,"SW1,SW2,SW3",C720477,https://jlcpcb.com/partdetail/TS-1088-AR02016/C720477,"JLCPCB Y32, Dec 13. Two builds."
+B4B-XH-A(LF)(SN),0.04990,3,0.1497,Top D.1,Quoted,1,,J3,C144395,https://jlcpcb.com/partdetail/JST-B4B_XH_A_LF_SN/C144395,"JLCPCB Y32, Dec 13. Includes ordering allowance."
+61300311121,0.20150,2,0.4030,Top D.1,Quoted,1,,J4,C2915006,https://jlcpcb.com/partdetail/WurthElektronik-61300311121/C2915006,"JLCPCB Y32, Dec 13. Two builds."
+0436500315,0.61930,2,1.2386,Top D.1,Quoted,1,,J5,C293546,https://jlcpcb.com/partdetail/MOLEX-436500315/C293546,"JLCPCB Y32, Dec 13. Two builds."
+220 uF 25 V capacitor,0.11770,4,0.4708,Top D.1,Quoted,2,,"C15,C16",C225867,https://jlcpcb.com/partdetail/Nichicon-UPW1E221MPD/C225867,"JLCPCB Y32, Dec 13. Two builds."
+0466002.NRHF,0.07240,6,0.4344,Top D.1,Quoted,1,,F1,C3105,https://jlcpcb.com/partdetail/Littelfuse-0466002NRHF/C3105,"JLCPCB Y32, Dec 13. Includes ordering allowance."
+SN74LV123ADR,0.53270,2,1.0654,Top D.1,Quoted,1,,U5,C134010,https://www.lcsc.com/product-detail/C134010.html,"JLCPCB Y32, Dec 13. Two builds."
+"74HCT08D,653",0.29060,2,0.5812,Top D.1,Quoted,1,,U6,C5959,https://www.lcsc.com/product-detail/C5959.html,"JLCPCB Y32, Dec 13. Two builds."
+Raspberry Pi 4,0.00,0,0.00,External,Owned,,1,,,https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/,Host computer. Reference only. No new cost.
+DM542TE driver,0.00,0,0.00,External,Owned,,2,,,https://www.omc-stepperonline.com/digital-stepper-driver,One per NEMA 23. Confirm count. Reference only. No new cost.
+TB6600 driver,0.00,0,0.00,External,Owned,,2,,,https://www.dfrobot.com/product-1547.html,Spare alternative. Not needed with DM542TE. Reference only. No new cost.
+NEMA 23 motor,0.00,0,0.00,External,"Owned, verify quantity",,2,,,https://www.omc-stepperonline.com/nema-23-stepper-motor,Motor family only. Reference only. No new cost.
+NEMA 17 motor,0.00,0,0.00,External,"Owned, verify quantity",,4,,,https://www.omc-stepperonline.com/nema-17-stepper-motor,Four planned axes. Confirm inventory and motor models. Reference only. No new cost.
+Motor wiring,0.00,0,0.00,External,Owned,,1 set,,,https://github.com/gmaxdragon/ForgeSeizoArm,"Existing wiring. Confirm gauge, contacts and length. Reference only. No new cost."
+TOTAL USD before shipping and taxes,,,182.56,Combined,Review,,,,,,"Main $119.50 including 5 bare boards and parts for 1. Top $63.06 including 5 boards and 2 assemblies. Excludes optional parts, off-board purchases, shipping, taxes and duties."
