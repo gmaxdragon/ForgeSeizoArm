@@ -9,4 +9,4 @@ These are the prices I got before shipping and taxes and all that stuff so it wi
 
 Also, I have a ton of parts so the price will be lower soon once I take inventory. I will do a partial assembly so that way I don't fry tiny components.
 
-AI also helped make the firmware for me since I was really tight on time.
+AI also helped make the firmware for me since I was really tight on time and I kept on loosing the files so I'm not sure if I included this already but my new computer doesn't let me add some files and it duplicates some and destroys some so AI helped me retrieve it and add it.
