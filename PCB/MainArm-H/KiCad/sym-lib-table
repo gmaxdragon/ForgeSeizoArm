@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "Seizo")(type "KiCad")(uri "${KIPRJMOD}/Seizo.kicad_sym")(options "")(descr "TI TPS3808 supervision and SN74LVC1G74DCT latch")))

@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "SeizoLogic") (type "KiCad") (uri "${KIPRJMOD}/SeizoLogic.kicad_sym") (options "") (descr "Device-specific Rev D.1 logic symbols")))
