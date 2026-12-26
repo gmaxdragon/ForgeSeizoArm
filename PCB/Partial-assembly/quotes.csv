@@ -1,0 +1,3 @@
+Board,Date,Size mm,Layers,Finish,PCB qty,Top assembled,References per PCB,Bare batch USD,Setup,Stencil,Parts,Extended fees,SMT,Special,Assembly USD,Batch total USD,Source
+Main H,2026-12-26,198 x 145,4,Lead-free HASL,5,2,U29 U30 U31 U33,48.5,8.24,1.55,15.30,9.27,0.27,0,34.63,83.13,https://cart.jlcpcb.com/quote
+Top D.1,2026-12-26,72 x 37,2,Lead-free HASL,5,2,J1 J2 U1,3.2,8.24,1.55,7.70,6.18,0.20,0.12,23.99,27.19,https://cart.jlcpcb.com/quote

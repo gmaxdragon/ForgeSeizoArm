@@ -1,5 +1,9 @@
 Part,Cost,Quantity to buy,Total cost if needed,Board,Status,Per board,Reuse quantity,References,Manufacturer part or code,Supplier link,Notes
-Main PCB fabrication,9.70,5,48.50,Main H,Buy,1,,,JLCPCB,https://cart.jlcpcb.com/quote,"Dec 26 calculator for 5 bare 198 x 145 mm FR-4 boards, 4 layers, 1.6 mm, lead-free HASL. Includes engineering and finish. Hand assemble one."
+Bare PCB batch,9.70,5,48.50,Main H,Factory,,,,JLCPCB,https://cart.jlcpcb.com/quote,"Dec 26 quote. Five bare boards, two partially assembled on top."
+Economic setup,8.24,1,8.24,Main H,Factory,,,,JLCPCB,https://cart.jlcpcb.com/quote,"Dec 26 quote. Five bare boards, two partially assembled on top."
+Stencil,1.55,1,1.55,Main H,Factory,,,,JLCPCB,https://cart.jlcpcb.com/quote,"Dec 26 quote. Five bare boards, two partially assembled on top."
+Extended component loading,3.09,3,9.27,Main H,Factory,,,,JLCPCB,https://cart.jlcpcb.com/quote,"Dec 26 quote. Five bare boards, two partially assembled on top."
+SMT assembly,0.27,1,0.27,Main H,Factory,,,,JLCPCB,https://cart.jlcpcb.com/quote,"Dec 26 quote. Five bare boards, two partially assembled on top."
 1.8k 1%,0.18000,4,0.72,Main H,Buy,4,,R94 R95 R110 R111,ERJ-8ENF1801V,https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-8ENF1801V/1746557,Footprint R_1206_3216Metric.
 100R,0.03400,10,0.34,Main H,Buy,6,,R25 R27 R29 R34 R36 R38,RC0805FR-07100RL,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100RL/727543,Lower cost at this quantity. Includes 4 spare(s). Footprint R_0805_2012Metric.
 100nF,0.04500,24,1.08,Main H,Buy,24,,C1 C4 C6 C8 C9 C10 C11 C12 C13 C14 C20 C21 C42 C43 C44 C45 C46 C47 C48 C49 C50 C51 C52 C53,CL21B104KBCNNNC,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661,Footprint C_0805_2012Metric.
@@ -29,13 +33,13 @@ Raspberry Pi Pico,4.59000,1,4.59,Main H,Buy,1,,A1,SC0915,https://www.digikey.com
 SHLDR,0.16000,1,0.16,Main H,Buy,1,,J38,B2P-VH,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2P-VH/926547,Board connector only. Confirm mating cable and pin order. Footprint JST_VH_B2P-VH_1x02_P3.96mm_Vertical.
 SMBJ15A,0.43000,4,1.72,Main H,Buy,4,,D5 D6 D7 D8,SMBJ15A,https://www.digikey.com/en/products/detail/smc-diode-solutions-llc/SMBJ15A/29198785,Footprint D_SMB.
 SMBJ5.0A,0.77000,1,0.77,Main H,Buy,1,,D9,SMBJ5.0A,https://www.digikey.com/en/products/detail/semtech-corporation/SMBJ5-0A/26252743,Footprint D_SMB.
-SN74HC688PW,0.96000,1,0.96,Main H,Buy,1,,U31,SN74HC688PWR,https://www.digikey.com/en/products/detail/texas-instruments/SN74HC688PWR/377029,Footprint TSSOP-20_4.4x6.5mm_P0.65mm.
+SN74HC688PWR,0.84640,2,1.6928,Main H,Factory,1,,U31,C132045,https://www.lcsc.com/product-detail/74-Series_TI_SN74HC688PWR_SN74HC688PWR_C132045.html,JLCPCB Dec 26. Quantity for two boards including any assembly allowance. Do not buy separately.
 SN74LVC1G02DBV,0.90000,1,0.90,Main H,Buy,1,,U34,SN74LVC1G02DBVT,https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G02DBVT/3506125,DBVT packaging for DBV footprint. Footprint SOT-23-5.
 SN74LVC1G07DBV,0.14000,1,0.14,Main H,Buy,1,,U26,SN74LVC1G07DBVR,https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G07DBVR/377454,Footprint SOT-23-5.
 SN74LVC1G14DBV,0.14000,1,0.14,Main H,Buy,1,,U32,SN74LVC1G14DBVR,https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G14DBVR/385724,Footprint SOT-23-5.
 SN74LVC1G17DBV,0.96000,2,1.92,Main H,Buy,2,,U27 U28,SN74LVC1G17DBVT,https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC1G17DBVT/1592019,DBVT packaging for DBV footprint. Footprint SOT-23-5.
-SN74LVC1G74DCT,0.89980,1,0.90,Main H,Buy,1,,U29,SN74LVC1G74DCTR,https://www.lcsc.com/product-image/C840104.html,LCSC C840104. Verify availability before ordering. Footprint SSOP-8_2.95x2.8mm_P0.65mm_TI_DCT0008A.
-SN74LVC244APW,0.52000,2,1.04,Main H,Buy,2,,U30 U33,SN74LVC244APWR,https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC244APWR/276498,Footprint TSSOP-20_4.4x6.5mm_P0.65mm.
+SN74LVC1G74DCTR,2.51290,5,12.5645,Main H,Factory,1,,U29,C840104,https://jlcpcb.com/partdetail/TexasInstruments-SN74LVC1G74DCTR/C840104,JLCPCB Dec 26. Quantity for two boards including any assembly allowance. Do not buy separately.
+SN74LVC244APWR,0.25950,4,1.0380,Main H,Factory,2,,U30 U33,C7668,https://jlcpcb.com/partdetail/TexasInstruments-SN74LVC244APWR/C7668,JLCPCB Dec 26. Quantity for two boards including any assembly allowance. Do not buy separately.
 SS56,0.10490,5,0.52,Main H,Buy,4,,D1 D2 D3 D4,SS56 / C237245,https://www.lcsc.com/product-detail/C237245.html,LCSC minimum five. Four fitted and one spare. Footprint D_SMC.
 STATUS,0.16000,1,0.16,Main H,Buy,1,,J14,B3B-PH-K-S,https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-PH-K-S/926612,Board connector only. Confirm mating cable and pin order. Footprint JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical.
 TL431BIDBZ,0.38000,2,0.76,Main H,Buy,2,,U13 U14,TL431BIDBZR,https://www.digikey.com/en/products/detail/texas-instruments/TL431BIDBZR/863704,Footprint SOT-23.
@@ -56,41 +60,40 @@ I2C IMU,0.20000,0,0.00,Main H,Optional,1,,J37,B4B-PH-K-S,https://www.digikey.com
 INA226,3.19000,0,0.00,Main H,Optional,5,,U1 U2 U3 U4 U9,INA226AIDGSR,https://www.digikey.com/en/products/detail/texas-instruments/INA226AIDGSR/2687236,Optional positions left empty. Unit price shown for reference. Footprint TSSOP-10_3x3mm_P0.5mm.
 SINK PADS,0.00000,0,0.00,Main H,Optional,4,,J55 J56 J57 J58,PCB copper,https://github.com/gmaxdragon/ForgeSeizoArm/tree/main/PCB/MainArm-H,Four integrated pad pairs. No separate component. External energy absorbers excluded. Footprint SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm.
 SS56,0.10490,0,0.00,Main H,Optional,1,,D11,SS56 / C237245,https://www.lcsc.com/product-detail/C237245.html,Spare included with D1 to D4. Leave D11 empty. Optional positions left empty. Unit price shown for reference. Footprint D_SMC.
-Top PCB fabrication,1.04,5,5.20,Top D.1,Quoted,,,,JLCPCB Y32,https://cart.jlcpcb.com/quote,"Dec 13 quote. Five boards, two assembled, three bare. Lead-free finish."
-Setup and stencil,9.79,1,9.79,Top D.1,Quoted,,,,JLCPCB Y32,https://jlcpcb.com/pcb-assembly,Batch fee for two complete assemblies.
-Extended part loading,24.72,1,24.72,Top D.1,Quoted,,,,JLCPCB Y32,https://jlcpcb.com/pcb-assembly,Batch fee for two complete assemblies.
-Surface mount assembly,0.77,1,0.77,Top D.1,Quoted,,,,JLCPCB Y32,https://jlcpcb.com/pcb-assembly,Batch fee for two complete assemblies.
-Placement review,0.45,1,0.45,Top D.1,Quoted,,,,JLCPCB Y32,https://jlcpcb.com/pcb-assembly,Batch fee for two complete assemblies.
-Hand soldering,4.14,1,4.14,Top D.1,Quoted,,,,JLCPCB Y32,https://jlcpcb.com/pcb-assembly,Batch fee for two complete assemblies.
-Special parts and nitrogen,0.98,1,0.98,Top D.1,Quoted,,,,JLCPCB Y32,https://jlcpcb.com/pcb-assembly,Batch fee for two complete assemblies.
-U262-161N-4BVC11,0.40720,4,1.6288,Top D.1,Quoted,2,,"J1,J2",C319148,https://jlcpcb.com/partdetail/XKBConnectivity-U262_161N4BVC11/C319148,"JLCPCB Y32, Dec 13. Two builds."
-ESP32-C3-WROOM-02-N4,3.03580,2,6.0716,Top D.1,Quoted,1,,U1,C2934560,https://jlcpcb.com/partdetail/3281215-ESP32_C3_WROOM_02N4/C2934560,"JLCPCB Y32, Dec 13. Two builds."
-AP2112K-3.3,0.16640,5,0.8320,Top D.1,Quoted,1,,U2,C51118,https://jlcpcb.com/partdetail/C51118,"JLCPCB Y32, Dec 13. Includes ordering allowance."
-TPS2553DBVR,0.53920,5,2.6960,Top D.1,Quoted,2,,"U3,U4",C55266,https://jlcpcb.com/partdetail/TexasInstruments-TPS2553DBVR/C55266,"JLCPCB Y32, Dec 13. Includes ordering allowance."
-USBLC6-2SC6,0.16160,5,0.8080,Top D.1,Quoted,1,,D1,C7519,https://jlcpcb.com/partdetail/USBLC6-2SC6/C7519,"JLCPCB Y32, Dec 13. Includes ordering allowance."
-5k1 resistor 0603,0.00150,8,0.0120,Top D.1,Quoted,4,,"R1,R2,R3,R4",C23186,https://jlcpcb.com/partdetail/23913-0603WAF5101T5E/C23186,"JLCPCB Y32, Dec 13. Two builds."
-22 resistor 0603,0.00140,4,0.0056,Top D.1,Quoted,2,,"R5,R6",C23345,https://jlcpcb.com/partdetail/C23345,"JLCPCB Y32, Dec 13. Two builds."
-10k resistor 0603,0.00170,20,0.0340,Top D.1,Quoted,10,,"R7,R8,R9,R10,R11,R12,R20,R21,R26,R27",C25804,https://jlcpcb.com/partdetail/C25804,"JLCPCB Y32, Dec 13. Two builds."
-4k7 resistor 0603,0.00160,8,0.0128,Top D.1,Quoted,4,,"R13,R14,R15,R16",C23162,https://jlcpcb.com/partdetail/C23162,"JLCPCB Y32, Dec 13. Two builds."
-220k resistor 0603,0.00150,4,0.0060,Top D.1,Quoted,2,,"R17,R18",C22961,https://jlcpcb.com/partdetail/0603WAF2203T5E/C22961,"JLCPCB Y32, Dec 13. Two builds."
-1k resistor 0603,0.00150,2,0.0030,Top D.1,Quoted,1,,R19,C21190,https://jlcpcb.com/partdetail/C21190,"JLCPCB Y32, Dec 13. Two builds."
-20k resistor 0603,0.00170,4,0.0068,Top D.1,Quoted,2,,"R22,R23",C4184,https://jlcpcb.com/partdetail/0603WAF2002T5E/C4184,"JLCPCB Y32, Dec 13. Two builds."
-100 resistor 0603,0.00160,4,0.0064,Top D.1,Quoted,2,,"R24,R25",C22775,https://jlcpcb.com/partdetail/C22775,"JLCPCB Y32, Dec 13. Two builds."
-1uF capacitor 0603,0.00870,8,0.0696,Top D.1,Quoted,4,,"C1,C4,C10,C11",C15849,https://jlcpcb.com/partdetail/C15849,"JLCPCB Y32, Dec 13. Two builds."
-10uF capacitor 0805,0.02210,4,0.0884,Top D.1,Quoted,2,,"C2,C5",C15850,https://jlcpcb.com/partdetail/C15850,"JLCPCB Y32, Dec 13. Two builds."
-100nF capacitor 0603,0.00510,16,0.0816,Top D.1,Quoted,8,,"C3,C6,C7,C8,C9,C12,C13,C14",C14663,https://jlcpcb.com/partdetail/C14663,"JLCPCB Y32, Dec 13. Two builds."
-TS-1088,0.05040,6,0.3024,Top D.1,Quoted,3,,"SW1,SW2,SW3",C720477,https://jlcpcb.com/partdetail/TS-1088-AR02016/C720477,"JLCPCB Y32, Dec 13. Two builds."
-B4B-XH-A(LF)(SN),0.04990,3,0.1497,Top D.1,Quoted,1,,J3,C144395,https://jlcpcb.com/partdetail/JST-B4B_XH_A_LF_SN/C144395,"JLCPCB Y32, Dec 13. Includes ordering allowance."
-61300311121,0.20150,2,0.4030,Top D.1,Quoted,1,,J4,C2915006,https://jlcpcb.com/partdetail/WurthElektronik-61300311121/C2915006,"JLCPCB Y32, Dec 13. Two builds."
-0436500315,0.61930,2,1.2386,Top D.1,Quoted,1,,J5,C293546,https://jlcpcb.com/partdetail/MOLEX-436500315/C293546,"JLCPCB Y32, Dec 13. Two builds."
-220 uF 25 V capacitor,0.11770,4,0.4708,Top D.1,Quoted,2,,"C15,C16",C225867,https://jlcpcb.com/partdetail/Nichicon-UPW1E221MPD/C225867,"JLCPCB Y32, Dec 13. Two builds."
-0466002.NRHF,0.07240,6,0.4344,Top D.1,Quoted,1,,F1,C3105,https://jlcpcb.com/partdetail/Littelfuse-0466002NRHF/C3105,"JLCPCB Y32, Dec 13. Includes ordering allowance."
-SN74LV123ADR,0.53270,2,1.0654,Top D.1,Quoted,1,,U5,C134010,https://www.lcsc.com/product-detail/C134010.html,"JLCPCB Y32, Dec 13. Two builds."
-"74HCT08D,653",0.29060,2,0.5812,Top D.1,Quoted,1,,U6,C5959,https://www.lcsc.com/product-detail/C5959.html,"JLCPCB Y32, Dec 13. Two builds."
+Bare PCB batch,0.64,5,3.20,Top D.1,Factory,,,,JLCPCB,https://cart.jlcpcb.com/quote,"Dec 26 quote. Five bare boards, two partially assembled on top."
+Economic setup,8.24,1,8.24,Top D.1,Factory,,,,JLCPCB,https://cart.jlcpcb.com/quote,"Dec 26 quote. Five bare boards, two partially assembled on top."
+Stencil,1.55,1,1.55,Top D.1,Factory,,,,JLCPCB,https://cart.jlcpcb.com/quote,"Dec 26 quote. Five bare boards, two partially assembled on top."
+Extended component loading,3.09,2,6.18,Top D.1,Factory,,,,JLCPCB,https://cart.jlcpcb.com/quote,"Dec 26 quote. Five bare boards, two partially assembled on top."
+SMT assembly,0.20,1,0.20,Top D.1,Factory,,,,JLCPCB,https://cart.jlcpcb.com/quote,"Dec 26 quote. Five bare boards, two partially assembled on top."
+Special components,0.12,1,0.12,Top D.1,Factory,,,,JLCPCB,https://cart.jlcpcb.com/quote,"Dec 26 quote. Five bare boards, two partially assembled on top."
+U262-161N-4BVC11,0.40720,4,1.6288,Top D.1,Factory,2,,"J1,J2",C319148,https://jlcpcb.com/partdetail/XKBConnectivity-U262_161N4BVC11/C319148,JLCPCB Dec 26. Quantity for two boards including any assembly allowance. Do not buy separately.
+ESP32-C3-WROOM-02-N4,3.03580,2,6.0716,Top D.1,Factory,1,,U1,C2934560,https://jlcpcb.com/partdetail/3281215-ESP32_C3_WROOM_02N4/C2934560,JLCPCB Dec 26. Quantity for two boards including any assembly allowance. Do not buy separately.
+AP2112K-3.3,0.17260,5,0.86,Top D.1,Buy,1,,U2,C51118,https://www.lcsc.com/product-detail/voltage-regulators-linear-low-drop-out-ldo-regulators_diodes-ap2112k-3-3trg1_C51118.html,Loose parts for one board. Includes supplier minimum. LCSC listed price.
+TPS2553DBVR,0.59660,2,1.19,Top D.1,Buy,2,,"U3,U4",C55266,https://www.lcsc.com/product-detail/C55266.html,Loose parts for one board. LCSC listed price.
+USBLC6-2SC6,0.17850,5,0.89,Top D.1,Buy,1,,D1,C7519,https://www.lcsc.com/product-detail/Diodes-ESD_STMicroelectronics_USBLC6-2SC6_USBLC6-2SC6_C7519.html,Loose parts for one board. Includes supplier minimum. LCSC listed price.
+5k1 resistor 0603,0.00250,100,0.25,Top D.1,Buy,4,,"R1,R2,R3,R4",C23186,https://www.lcsc.com/product-detail/_UNI-ROYAL-Uniroyal-Elec-_C23186.html,Loose parts for one board. Includes supplier minimum. LCSC listed price.
+22 resistor 0603,0.00180,100,0.18,Top D.1,Buy,2,,"R5,R6",C23345,https://www.lcsc.com/product-detail/C23345.html,Loose parts for one board. Includes supplier minimum. LCSC listed price.
+10k resistor 0603,0.00270,100,0.27,Top D.1,Buy,10,,"R7,R8,R9,R10,R11,R12,R20,R21,R26,R27",C25804,https://www.lcsc.com/product-detail/C25804.html,Loose parts for one board. Includes supplier minimum. LCSC listed price.
+4k7 resistor 0603,0.00160,100,0.16,Top D.1,Buy,4,,"R13,R14,R15,R16",C23162,https://www.lcsc.com/product-image/C23162.html,Loose parts for one board. Includes supplier minimum. LCSC listed price.
+220k resistor 0603,0.00150,100,0.15,Top D.1,Buy,2,,"R17,R18",C22961,https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF2203T5E_C22961.html,Loose parts for one board. Includes supplier minimum. LCSC listed price.
+1k resistor 0603,0.00150,100,0.15,Top D.1,Buy,1,,R19,C21190,https://www.lcsc.com/product-image/C21190.html,Loose parts for one board. Includes supplier minimum. LCSC listed price.
+20k resistor 0603,0.00170,100,0.17,Top D.1,Buy,2,,"R22,R23",C4184,https://www.lcsc.com/product-image/C4184.html,Loose parts for one board. Includes supplier minimum. LCSC listed price.
+100 resistor 0603,0.00160,100,0.16,Top D.1,Buy,2,,"R24,R25",C22775,https://www.lcsc.com/product-image/C22775.html,Loose parts for one board. Includes supplier minimum. LCSC listed price.
+1uF capacitor 0603,0.00870,50,0.44,Top D.1,Buy,4,,"C1,C4,C10,C11",C15849,https://www.lcsc.com/product-image/C15849.html,Loose parts for one board. Includes supplier minimum. LCSC listed price.
+10uF capacitor 0805,0.08500,20,1.70,Top D.1,Buy,2,,"C2,C5",C15850,https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_Samsung-Electro-Mechanics-CL21A106KAYNNNE_C15850.html,Loose parts for one board. Includes supplier minimum. LCSC listed price.
+100nF capacitor 0603,0.01240,50,0.62,Top D.1,Buy,8,,"C3,C6,C7,C8,C9,C12,C13,C14",C14663,https://www.lcsc.com/product-detail/_YAGEO-_C14663.html,Loose parts for one board. Includes supplier minimum. LCSC listed price.
+TS-1088,0.05300,10,0.53,Top D.1,Buy,3,,"SW1,SW2,SW3",C720477,https://www.lcsc.com/product-detail/Pushbutton-Switches_XUNPU-TS-1088-AR02016_C720477.html,Loose parts for one board. Includes supplier minimum. LCSC listed price.
+B4B-XH-A(LF)(SN),0.05740,10,0.57,Top D.1,Buy,1,,J3,C144395,https://www.lcsc.com/product-image/C144395.html,Loose parts for one board. Includes supplier minimum. LCSC listed price.
+61300311121,0.13000,1,0.13,Top D.1,Buy,1,,J4,C2915006,https://www.digikey.com/en/products/detail/wurth-electronics-inc/61300311121/732-5316-ND/4846825,Loose parts for one board. DigiKey listed price.
+0436500315,0.69950,1,0.70,Top D.1,Buy,1,,J5,C293546,https://www.lcsc.com/product-detail/Wire-To-Board-Connector_MOLEX-436500315_C293546.html,Loose parts for one board. LCSC listed price.
+220 uF 25 V capacitor,0.57000,2,1.14,Top D.1,Buy,2,,"C15,C16",C225867,https://www.digikey.com/en/products/detail/nichicon/UPW1E221MPD/589564,Loose parts for one board. DigiKey listed price.
+0466002.NRHF,0.06630,10,0.66,Top D.1,Buy,1,,F1,C3105,https://www.lcsc.com/product-detail/C3105.html,Loose parts for one board. Includes supplier minimum. LCSC listed price.
+SN74LV123ADR,0.54520,1,0.55,Top D.1,Buy,1,,U5,C134010,https://www.lcsc.com/product-detail/C134010.html,Loose parts for one board. LCSC listed price.
+"74HCT08D,653",0.30170,5,1.51,Top D.1,Buy,1,,U6,C5959,https://www.lcsc.com/product-detail/C5959.html,Loose parts for one board. Includes supplier minimum. LCSC listed price.
 Raspberry Pi 4,0.00,0,0.00,External,Owned,,1,,,https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/,Host computer. Reference only. No new cost.
 DM542TE driver,0.00,0,0.00,External,Owned,,2,,,https://www.omc-stepperonline.com/digital-stepper-driver,One per NEMA 23. Confirm count. Reference only. No new cost.
 TB6600 driver,0.00,0,0.00,External,Owned,,2,,,https://www.dfrobot.com/product-1547.html,Spare alternative. Not needed with DM542TE. Reference only. No new cost.
 NEMA 23 motor,0.00,0,0.00,External,"Owned, verify quantity",,2,,,https://www.omc-stepperonline.com/nema-23-stepper-motor,Motor family only. Reference only. No new cost.
 NEMA 17 motor,0.00,0,0.00,External,"Owned, verify quantity",,4,,,https://www.omc-stepperonline.com/nema-17-stepper-motor,Four planned axes. Confirm inventory and motor models. Reference only. No new cost.
 Motor wiring,0.00,0,0.00,External,Owned,,1 set,,,https://github.com/gmaxdragon/ForgeSeizoArm,"Existing wiring. Confirm gauge, contacts and length. Reference only. No new cost."
-TOTAL USD before shipping and taxes,,,182.56,Combined,Review,,,,,,"Main $119.50 including 5 bare boards and parts for 1. Top $63.06 including 5 boards and 2 assemblies. Excludes optional parts, off-board purchases, shipping, taxes and duties."
+TOTAL USD before shipping and taxes,,,191.40,Combined,Review,,,,,,"Two Dec 26 partial batches plus loose parts to finish one of each. Excludes optional parts, off-board purchases, freight and duties."

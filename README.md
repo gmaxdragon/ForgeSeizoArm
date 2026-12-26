@@ -8,3 +8,5 @@ These are the 2 controllers of the massive 1.2 meter or 4 feet ish robotic arm I
 These are the prices I got before shipping and taxes and all that stuff so it will probably increase a ton and I think that the toparm pcb had a deal going on so that's how I was able to get it so low. I can prob try soldering it tho.
 
 Also, I have a ton of parts so the price will be lower soon once I take inventory. I will do a partial assembly so that way I don't fry tiny components.
+
+AI also helped make the firmware for me since I was really tight on time.
